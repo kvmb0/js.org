@@ -1922,6 +1922,7 @@ var cnames_active = {
   "livevalidate": "thedhanawada.github.io/LiveValidateJS",
   "lizard": "demenigeco.github.io/lizard.js.org",
   "lizzy": "stoyan.github.io/Lizzy.js",
+  "asanalidev-linux": "asanalidev-linuxjs.onrender.com",
   "llama-ui": "promptpasture.github.io/llama.ui",
   "lmadactyl": "hosting.gitbook.io", // noCF
   "localize": "localize.github.io",
