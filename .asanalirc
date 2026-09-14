@@ -1,1 +1,7 @@
-{"name":"js.org","author":"itsAsanali","language":"javascript","license":"none","encoding":"UTF-8"}
+{
+    "name": "js.org",
+    "author": "asanaIi",
+    "language": "javascript",
+    "license": "none",
+    "encoding": "UTF-8"
+}
